@@ -4,11 +4,11 @@ dotenv.config()
 const{ GoogleGenAI }= require("@google/genai");
 
 const ai = new GoogleGenAI({apiKey:process.env.GEMINIAPIKEY});
-async function apicall(){
+async function apicall(query){
 
 const interaction = await ai.interactions.create({
   model: "gemini-3.5-flash-lite",
-  input: 'query',
+  input: query,
 });
 
 
