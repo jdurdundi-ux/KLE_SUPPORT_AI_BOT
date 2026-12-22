@@ -13,6 +13,6 @@ const interaction = await ai.interactions.create({
 
 
 
-console.log(interaction.output_text);
+return interaction.output_text
 }
 module.exports=apicall
