@@ -7,7 +7,7 @@ const ai = new GoogleGenAI({apiKey:process.env.GEMINIAPIKEY});
 async function apicall(){
 
 const interaction = await ai.interactions.create({
-  model: "gemini-3.5-flash -lite",
+  model: "gemini-3.5-flash-lite",
   input: 'query',
 });
 
